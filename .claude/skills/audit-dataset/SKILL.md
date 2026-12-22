@@ -5,7 +5,7 @@ description: Guide the student through checking a computer vision dataset. Use w
 
 # Audit the dataset
 
-Read `topic/topic.md` first. Then cover these one at a time:
+Read `topic/topic.md` first. If the student asked about one item, start there. Otherwise cover these one at a time:
 
 1. **Source:** link, license, citation, and version.
 2. **Counts:** images, labels, and classes in each split.

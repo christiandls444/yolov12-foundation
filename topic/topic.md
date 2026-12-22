@@ -18,6 +18,7 @@ Replace every _blank_. Write "unknown" if you have not checked yet.
 ## Dataset
 
 - **Name and link:** _blank_
+- **Folder on my computer:** _blank_
 - **License and citation:** _blank_
 - **Number of images:** _blank_
 - **Annotation format:** _blank_

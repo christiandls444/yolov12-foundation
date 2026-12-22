@@ -1,6 +1,6 @@
 ---
 name: review-design
-description: Review a design or code the student wrote. Use when they ask for feedback on modules, functions, structure, abstraction, or errors in their own project code.
+description: Review a design or code the student wrote. Use when they ask for feedback on modules, functions, structure, abstraction, or errors in their own project code, or how to start a design.
 ---
 
 # Review the design

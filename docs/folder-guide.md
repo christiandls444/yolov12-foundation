@@ -12,4 +12,12 @@ Your own project will need places for these things. The names and design are you
 | Test results | Are they apart from training results? | Your choice |
 | Paper | Can every number be traced to a result? | Your choice |
 
-`.gitignore` already excludes `/data/`, `/runs/`, model weights, PDFs, and ZIP files. If the submission needs any of them, add them to the ZIP yourself.
+`.gitignore` already excludes the top-level `data/` and `datasets/` folders, every `runs/` folder, model weights, PDFs, and archives such as ZIP files. If the submission needs any of them, add them to the ZIP yourself.
+
+Keep datasets in `data/` or `datasets/`. Images placed anywhere else, such as in `topic/`, will be committed.
+
+Not sure why a file is missing from git? This shows the rule that excludes it:
+
+```bash
+git check-ignore -v path/to/file
+```

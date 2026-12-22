@@ -229,16 +229,27 @@ __marimo__/
 # School and professor materials: local only, except the guide
 /private/*
 !/private/README.md
-CustomYOLOv12*.ipynb
-*.pdf
+[Cc]ustom[Yy][Oo][Ll][Oo][Vv]12*.ipynb
+*.[Pp][Dd][Ff]
 
 # Datasets, weights and training output: submit these in the ZIP, not in git
+# /data/ and /datasets/ match the top level only, so code in src/data/ is kept
 /data/
-/runs/
-*.pt
+/datasets/
+runs/
+*.[Pp][Tt]
+*.pth
 *.onnx
-*.zip
-*.rar
+*.safetensors
+*.[Zz][Ii][Pp]
+*.[Rr][Aa][Rr]
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# The Python template above ignores lib/. Keep it, in case your own code lives there
+!lib/
 
 # Secrets and personal settings
 .env.*
