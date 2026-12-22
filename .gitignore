@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------
+# yolov12-foundation: files that must never reach GitHub
+# ---------------------------------------------------------------
+
+# School and professor materials: local only, except the guide
+/private/*
+!/private/README.md
+CustomYOLOv12*.ipynb
+*.pdf
+
+# Datasets, weights and training output: submit these in the ZIP, not in git
+/data/
+/runs/
+*.pt
+*.onnx
+*.zip
+*.rar
+
+# Secrets and personal settings
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+.claude/settings.local.json
+
+# macOS
+.DS_Store
