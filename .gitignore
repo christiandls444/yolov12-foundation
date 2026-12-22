@@ -221,3 +221,43 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------
+# yolov12-foundation: files that must never reach GitHub
+# ---------------------------------------------------------------
+
+# School and professor materials: local only, except the guide
+/private/*
+!/private/README.md
+[Cc]ustom[Yy][Oo][Ll][Oo][Vv]12*.ipynb
+*.[Pp][Dd][Ff]
+
+# Datasets, weights and training output: submit these in the ZIP, not in git
+# /data/ and /datasets/ match the top level only, so code in src/data/ is kept
+/data/
+/datasets/
+runs/
+*.[Pp][Tt]
+*.pth
+*.onnx
+*.safetensors
+*.[Zz][Ii][Pp]
+*.[Rr][Aa][Rr]
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# The Python template above ignores lib/. Keep it, in case your own code lives there
+!lib/
+
+# Secrets and personal settings
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+.claude/settings.local.json
+
+# macOS
+.DS_Store
